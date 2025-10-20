@@ -1,0 +1,18 @@
+{
+  "name": "node_courses",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules npx jest",
+    "test:cov": "NODE_OPTIONS=--experimental-vm-modules npx jest --coverage",
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^28.1.3"
+  }
+}
